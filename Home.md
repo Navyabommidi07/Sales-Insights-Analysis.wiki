@@ -1,4 +1,4 @@
-**# Welcome to the Sales-Insights-Analysis wiki!**
+**Welcome to the Sales-Insights-Analysis wiki!**
 
 **Call Center Analysis Excel Dashbaord**
 
